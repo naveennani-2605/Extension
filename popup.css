@@ -1,0 +1,84 @@
+body {
+    width: 260px;
+    padding: 15px;
+    background: #343541;
+    color: #eaeaea;
+    font-family: "Segoe UI", Arial, sans-serif;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: #10a37f;
+}
+
+/* Result Box */
+#status {
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    background: #444654;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.meter {
+  height: 10px;
+  width: 100%;
+  background: #2f2f2f;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+.meter-fill {
+  height: 100%;
+  width: 0%;
+  transition: width 0.6s ease-in-out;
+  border-radius: 10px;
+}
+
+/* Colors */
+.safe {
+    color: #00ff9d;
+}
+
+.warn {
+    color: #ffd700;
+}
+
+.danger {
+    color: #ff4d4d;
+}
+
+.safe-bar {
+    background: #00ff9d;
+}
+
+.warn-bar {
+    background: #ffd700;
+}
+
+.danger-bar {
+    background: #ff4d4d;
+}
+
+/* 🚨 Blinking alert */
+@keyframes blink {
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.4;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+.blink {
+    animation: blink 1s infinite;
+}
